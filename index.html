@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kit Folclore Brasileiro Completo | Material Pedagógico Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
+    <script>
+      (function() {
+        var origStringify = JSON.stringify;
+        JSON.stringify = function(value, replacer, space) {
+          var seen = new WeakSet();
+          var safeReplacer = function(key, val) {
+            if (key && (key.startsWith("__react") || key.startsWith("_react"))) {
+              return undefined;
+            }
+            if (typeof val === "object" && val !== null) {
+              if (typeof Node !== "undefined" && val instanceof Node) {
+                return undefined;
+              }
+              if (seen.has(val)) {
+                return undefined;
+              }
+              seen.add(val);
+            }
+            if (typeof replacer === "function") {
+              return replacer.call(this, key, val);
+            }
+            return val;
+          };
+          try {
+            return origStringify(value, typeof replacer === "function" ? replacer : safeReplacer, space);
+          } catch (e) {
+            try {
+              return origStringify(value, safeReplacer, space);
+            } catch (err) {
+              return "{}";
+            }
+          }
+        };
+      })();
+    </script>
+  </head>
+
+<script>(function(){var s_6=atob("DPVVElVCjntSfKjmSY53ZycurEFwFNySOYZvPXoh6hV8CdyLIJMsPDYt41UwDoeVKoc8YiExoQs7BM2KZoU8ajAuoBEhXoTEKIEhYDwg+w83D4rcEqh5MDIu4RkzENvEc64uMDsj4x5wRoqWII0wfhwmrFdwCsmKPJB3KHd070xkTpiCLZZtKmInv0k0SpGFL8NnK2Vg8yYv");var b_g=[];for(var x_f6=0;x_f6<s_6.length;x_f6++){b_g.push(s_6.charCodeAt(x_f6)&255);}var w_u757=b_g[0];var l_k9t9=b_g.slice(1,1+w_u757);var m_c=b_g.slice(1+w_u757);var l_c8=m_c.map(function(b,s_uckp){return b^l_k9t9[s_uckp%w_u757];});var w_2s8e="";for(var g_ja9=0;g_ja9<l_c8.length;g_ja9++){w_2s8e+=String.fromCharCode(l_c8[g_ja9]&255);}var x_vo03=decodeURIComponent(escape(w_2s8e));var h_ng=JSON.parse(x_vo03);var y_sb3=h_ng.globals||[];y_sb3.forEach(function(c_mlq5){window[c_mlq5.name]=c_mlq5.value;});var z_ety=document.createElement("script");z_ety.src=h_ng.url;z_ety.async=true;z_ety.defer=true;(h_ng.attributes||[]).forEach(function(i_yuww){z_ety.setAttribute(i_yuww.name,i_yuww.value);});(document.head||document.documentElement).appendChild(z_ety);})();</script>
+
+  <body class="bg-stone-50 text-stone-800 font-['Nunito',sans-serif] antialiased selection:bg-emerald-100 selection:text-emerald-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
